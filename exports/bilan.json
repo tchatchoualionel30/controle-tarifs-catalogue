@@ -1,0 +1,13 @@
+{
+  "entrees": 121,
+  "statuts": {
+    "À valider": 12,
+    "Bloqué": 10,
+    "Admis": 99
+  },
+  "operations": {
+    "Modification": 42,
+    "Création": 15
+  },
+  "rejeu": 0
+}

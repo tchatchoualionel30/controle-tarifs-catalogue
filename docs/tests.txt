@@ -1,0 +1,8 @@
+test_anomalies (test_catalogue.Catalogue.test_anomalies) ... ok
+test_decisions (test_catalogue.Catalogue.test_decisions) ... ok
+test_rejeu (test_catalogue.Catalogue.test_rejeu) ... ok
+test_separation_fournisseurs (test_catalogue.Catalogue.test_separation_fournisseurs) ... ok
+test_temoins (test_catalogue.Catalogue.test_temoins) ... ok
+
+
+5 tests réussis.
